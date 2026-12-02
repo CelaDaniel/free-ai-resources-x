@@ -24,3 +24,4 @@
 - [Probabilistic Robotics (Thrun, Burgard, Fox)](http://www.probabilistic-robotics.org/) - Classic robotics textbook with supplementary resources. `Advanced`
 - [Modern Robotics (Lynch & Park)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) - Free textbook with video lectures on robot mechanics and control. `Intermediate`
 - [Introduction to Autonomous Robots (Correll et al.)](https://introduction-to-autonomous-robots.github.io/) - Free open textbook on autonomous robotics. `Beginner`
+- [BotsTest](https://botstest.com/) - Follow a free [tabletop robot-arm roadmap](https://botstest.com/roadmaps/learn/first-tabletop-arm/) through workspace checks, calibration, and pick-and-place sequencing. `Beginner`
