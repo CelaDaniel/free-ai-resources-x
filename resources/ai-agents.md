@@ -8,6 +8,7 @@
 - [DeepLearning.AI: Functions, Tools and Agents with LangChain](https://www.deeplearning.ai/short-courses/functions-tools-agents-langchain/) - Building tool-using AI agents. `Intermediate`
 - [DeepLearning.AI: Multi AI Agent Systems with crewAI](https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/) - Designing multi-agent collaboration systems. `Intermediate`
 - [Hugging Face: Building AI Agents](https://huggingface.co/learn/agents-course/unit0/introduction) - Free course on building agents with open-source tools. `Beginner`
+- [Orkas: Build Your First AI Agent Without a Terminal](https://orkas.ai/blog/build-ai-employees/?source=gh_free_ai_resources_x) - Use a filled-in job description to define inputs, acceptance checks, and human handoffs, then set up the work as an agent relay in Orkas. `Beginner`
 
 ### Frameworks & Tools
 
