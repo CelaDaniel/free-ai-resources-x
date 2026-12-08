@@ -16,6 +16,7 @@
 - [fast.ai: Practical Deep Learning](https://course.fast.ai/) - Build impressive portfolio projects with practical skills. `Beginner`
 - [Google: Machine Learning Career Resources](https://ai.google/education/) - Career development resources from Google. `All Levels`
 - [Microsoft: AI Skills Challenge](https://learn.microsoft.com/en-us/training/topics/ai) - Free learning paths with certificates. `All Levels`
+- [Tivrin Career & Hiring Intelligence MCP](https://tivrin.com/connector) - Zero-auth career market tools, role-to-JD matcher, and public Streamable HTTP MCP covering 465,000+ open roles and employer-stated pay benchmarks across 21+ markets. `All Levels`
 
 ### Portfolio & Community
 
