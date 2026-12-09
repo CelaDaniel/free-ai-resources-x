@@ -17,6 +17,7 @@
 - [Whisper (OpenAI)](https://github.com/openai/whisper) - Open-source speech recognition model with documentation and examples. `Intermediate`
 - [Librosa Documentation](https://librosa.org/doc/latest/index.html) - Python library for audio and music analysis with tutorials. `Beginner`
 - [ESPnet](https://github.com/espnet/espnet) - End-to-end speech processing toolkit with recipes and tutorials. `Advanced`
+- [Auralink](https://actnow.dev/auralink) - Free open-source macOS app for real-time local speech transcription and multilingual translation. `All Levels`
 
 ### Reading & Research
 
