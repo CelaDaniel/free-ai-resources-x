@@ -16,6 +16,7 @@
 - [InvokeAI](https://invoke-ai.github.io/InvokeAI/) - Open-source creative AI toolkit with professional features. `Beginner`
 - [Civitai](https://civitai.com/) - Community platform for sharing models, LoRAs, and prompts. `All Levels`
 - [OpenArt](https://openart.ai/) - Platform for discovering AI art workflows and prompts. `Beginner`
+- [Mint Modeler](https://mint.gg/free-ai-3d-model-generator) - Free AI 3D model generator (text and image to textured GLB) plus 8,500+ free CC0 3D models. `Beginner`
 
 ### Reading & Research
 
