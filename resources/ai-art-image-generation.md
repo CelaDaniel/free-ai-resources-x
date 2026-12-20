@@ -24,3 +24,4 @@
 - [ControlNet Paper & Code](https://github.com/lllyasviel/ControlNet) - Adding spatial control to diffusion models. `Advanced`
 - [Awesome Diffusion Models (GitHub)](https://github.com/diff-usion/Awesome-Diffusion-Models) - Curated list of diffusion model papers and resources. `All Levels`
 - [Neural Style Transfer Tutorial (PyTorch)](https://pytorch.org/tutorials/advanced/neural_style_tutorial.html) - Classic style transfer implementation guide. `Intermediate`
+- [Reference-image workflow to a print-ready menu poster (Chinese)](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) - Free written practice guide that covers a source photo, human approval, and checking print dimensions before handover. `Beginner`

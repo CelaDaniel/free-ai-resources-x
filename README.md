@@ -147,7 +147,7 @@ Not sure where to start? Choose your level:
 | [**Generative AI**](resources/generative-ai.md) | LLMs, text generation, diffusion models | 16 |
 | [**Prompt Engineering**](resources/prompt-engineering.md) | Crafting effective prompts, optimization techniques | 13 |
 | [**AI Agents**](resources/ai-agents.md) | Autonomous agents, tool use, multi-agent systems | 14 |
-| [**AI Art & Image Generation**](resources/ai-art-image-generation.md) | Stable Diffusion, ControlNet, creative AI tools | 14 |
+| [**AI Art & Image Generation**](resources/ai-art-image-generation.md) | Stable Diffusion, ControlNet, creative AI tools | 15 |
 | [**AI for Code Generation**](resources/ai-code-generation.md) | AI coding assistants, pair programming with AI | 13 |
 
 ### 💼 Professional Development
