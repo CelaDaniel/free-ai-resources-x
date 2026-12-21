@@ -23,3 +23,4 @@
 - [NIH Chest X-ray Dataset](https://nihcc.app.box.com/v/ChestXray-NIHCC) - Large-scale chest X-ray dataset for medical imaging research. `Intermediate`
 - [Grand Challenge](https://grand-challenge.org/) - Platform with biomedical image analysis challenges and datasets. `Intermediate`
 - [fast.ai: Medical Imaging](https://www.fast.ai/) - Practical deep learning applied to medical imaging examples. `Intermediate`
+- [Health Vietnam: Clinical Reference & MCP](https://github.com/healthvietnam/healthvietnam.com) - Open-access (CC-BY-4.0) healthcare reference suite with 60 browser-private clinical calculators, 52 evidence-based health quizzes across 28 specialties, 134,700+ Vietnam facility records, public Methodology Centers, and a zero-auth Remote MCP server (12 read-only tools) + 5 AI agent skills for educational reference. `All Levels`
