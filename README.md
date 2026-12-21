@@ -108,7 +108,7 @@ Not sure where to start? Choose your level:
 | [**Computer Vision**](resources/computer-vision.md) | Image processing, object detection, segmentation | 14 |
 | [**Natural Language Processing**](resources/nlp.md) | Text analysis, transformers, language models | 14 |
 | [**Audio & Speech Processing**](resources/audio-speech.md) | Speech recognition, TTS, audio classification | 13 |
-| [**AI in Healthcare**](resources/ai-healthcare.md) | Medical imaging, drug discovery, clinical AI | 13 |
+| [**AI in Healthcare**](resources/ai-healthcare.md) | Medical imaging, drug discovery, clinical AI | 14 |
 | [**AI in Finance**](resources/ai-finance.md) | Algorithmic trading, risk modeling, financial ML | 13 |
 | [**Robotics & Autonomous Systems**](resources/robotics.md) | ROS, robot learning, autonomous vehicles | 14 |
 
@@ -188,7 +188,7 @@ Every resource must be:
 | Metric | Value |
 |--------|-------|
 | **Categories** | 30 |
-| **Total Resources** | 411+ |
+| **Total Resources** | 412+ |
 | **Resource Types** | Courses, Books, Tools, Tutorials, Research |
 | **Difficulty Levels** | Beginner, Intermediate, Advanced |
 | **License** | MIT — use freely |
