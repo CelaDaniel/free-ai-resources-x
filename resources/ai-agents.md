@@ -24,3 +24,4 @@
 - [The Landscape of Emerging AI Agent Architectures](https://arxiv.org/abs/2404.11584) - Survey paper on agent architectures. `Advanced`
 - [Awesome AI Agents (GitHub)](https://github.com/e2b-dev/awesome-ai-agents) - Curated list of AI agent projects and resources. `All Levels`
 - [AI Agent Protocols (MCP)](https://modelcontextprotocol.io/) - Open protocol for connecting AI agents to data and tools. `Intermediate`
+- [AI Crawlers Benchmark 2026 (CC BY 4.0)](https://github.com/verpeak/ai-crawlers-benchmark-2026) - Open HTTP audit datasets and zero-dependency Python script measuring `robots.txt`, `/llms.txt`, `/pricing.md`, and JSON-LD agent readability across 140 public domains. `All Levels`
