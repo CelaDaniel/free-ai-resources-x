@@ -16,6 +16,7 @@
 - [Codeium](https://codeium.com/) - Free AI code completion for individuals. `Beginner`
 - [Continue (Open Source)](https://continue.dev/docs) - Open-source AI code assistant for VS Code and JetBrains. `Beginner`
 - [Aider Documentation](https://aider.chat/) - Open-source AI pair programming in the terminal. `Intermediate`
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted context plane and MCP server for coding agents that keeps shared memory, indexed code, document search, and run history on one server, flagging stale memories when code changes. `Intermediate`
 
 ### Reading & Research
 
