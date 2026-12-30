@@ -23,3 +23,4 @@
 - [Zipline](https://github.com/quantopian/zipline) - Pythonic algorithmic trading library for backtesting. `Intermediate`
 - [Microsoft Forecasting Repository](https://github.com/microsoft/forecasting) - Financial forecasting tutorials and best practices. `Intermediate`
 - [SSRN: Financial ML Papers](https://papers.ssrn.com/sol3/Jeljour_results.cfm?form_name=journalBrowse&journal_id=3930309) - Free access to financial ML research papers. `Advanced`
+- [FinHot](https://finhot.wangdada8208.xyz/en) - Free, keyless bilingual (EN/ZH) global and China financial news intelligence platform with event timelines, daily/weekly/monthly briefings, RSS, OpenAPI 3.1 REST API v1, `llms.txt`, and a read-only remote MCP server (7 tools) for AI agents. `All Levels`
