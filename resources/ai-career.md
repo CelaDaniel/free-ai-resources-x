@@ -8,6 +8,7 @@
 - [ML Interview Questions Repository](https://github.com/andrewekhalel/MLQuestions) - Curated collection of ML interview questions and answers. `Intermediate`
 - [Deep Learning Interviews Book](https://arxiv.org/abs/2201.00650) - Free book of deep learning interview questions. `Intermediate`
 - [ML System Design (GitHub)](https://github.com/chiphuyen/machine-learning-systems-design) - Guide to ML system design interviews. `Advanced`
+- [Second Summit: AI Interview Answer Builder](https://secondsummit.ai/tools/ai-interview-answer/) - Practice explaining an AI-assisted task, how you checked the output, and what result you measured. `Beginner`
 
 ### Career Development
 
