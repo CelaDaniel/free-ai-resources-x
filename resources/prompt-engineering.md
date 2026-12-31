@@ -21,5 +21,6 @@
 - [Chain-of-Thought Prompting Paper](https://arxiv.org/abs/2201.11903) - Foundational paper on reasoning through chain-of-thought. `Intermediate`
 - [PromptHero](https://prompthero.com/) - Community platform for sharing and discovering prompts. `Beginner`
 - [Awesome ChatGPT Prompts (GitHub)](https://github.com/f/awesome-chatgpt-prompts) - Curated collection of prompt examples and templates. `Beginner`
+- [DSH Explore: AI Prompt Templates](https://dshapp.ai/templates) - Practice writing testable interactions with editable examples for games, 3D scenes, and dashboards. `Beginner`
 - [Prompt Engineering for Code (GitHub Copilot)](https://github.blog/developer-skills/github/how-to-write-better-prompts-for-github-copilot/) - Guide to effective prompting for code generation. `Intermediate`
 - [DSPy Documentation](https://dspy-docs.vercel.app/) - Framework for programmatic prompt optimization. `Advanced`
