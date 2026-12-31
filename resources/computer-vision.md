@@ -24,3 +24,4 @@
 - [Ultralytics YOLOv8 Docs](https://docs.ultralytics.com/) - State-of-the-art object detection with tutorials and guides. `Intermediate`
 - [Segment Anything (Meta)](https://segment-anything.com/) - Foundation model for image segmentation with demos and code. `Intermediate`
 - [Hugging Face: Computer Vision Models](https://huggingface.co/models?pipeline_tag=image-classification) - Thousands of pre-trained vision models with documentation. `All Levels`
+- [Bounding Box IoU Calculator](https://groundsetdata.com/tools/bounding-box-iou-calculator) - Free interactive calculator that shows how intersection over union measures overlap between two bounding boxes, with an overlap preview and threshold check. `All Levels`
