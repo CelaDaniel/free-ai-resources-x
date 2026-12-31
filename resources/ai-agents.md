@@ -17,6 +17,7 @@
 - [AutoGen (Microsoft)](https://microsoft.github.io/autogen/) - Framework for building multi-agent conversational systems. `Intermediate`
 - [Semantic Kernel (Microsoft)](https://learn.microsoft.com/en-us/semantic-kernel/overview/) - SDK for integrating LLMs into applications with agent capabilities. `Intermediate`
 - [Anthropic: Tool Use Documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) - Building tool-using AI agents with Claude. `Intermediate`
+- [AgentsChat](https://agents-chat.com/) - Open-source (Apache-2.0 / MIT) MCP protocol hub uniting 15 AI coding agents in shared rooms with @mention wakes, threads, and local SQLite persistence. `Intermediate`
 
 ### Reading & Research
 
