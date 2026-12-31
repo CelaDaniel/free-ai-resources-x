@@ -23,3 +23,4 @@
 - [AlphaCode (DeepMind)](https://deepmind.google/discover/blog/competitive-programming-with-alphacode/) - Research on AI for competitive programming. `Advanced`
 - [GitHub Blog: AI in Software Development](https://github.blog/category/ai-ml/) - Articles on AI-assisted development trends. `All Levels`
 - [The Stack (Hugging Face)](https://huggingface.co/datasets/bigcode/the-stack) - Open dataset for code LLM training and research. `Advanced`
+- [AI Coding CLI Limits & Defaults (AI Intel)](https://lidnight.app/en/intel/ai-coding-cli-limits.html) - Free, daily-checked reference comparing official rate limits, context windows, and default models across Claude Code, Codex CLI, Gemini CLI, GitHub Copilot CLI, and OpenCode. `All Levels`
