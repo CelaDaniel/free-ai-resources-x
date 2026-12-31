@@ -15,6 +15,7 @@
 - [LLaVA (Large Language and Vision Assistant)](https://llava-vl.github.io/) - Open-source multimodal model with training code and demos. `Intermediate`
 - [ImageBind (Meta)](https://imagebind.metademolab.com/) - Model that binds six modalities with code and documentation. `Advanced`
 - [Stable Diffusion Documentation](https://stability.ai/stable-image) - Text-to-image generation model with extensive community resources. `Intermediate`
+- [AI Video Clipper Benchmark & FFmpeg 9:16 Toolkit](https://github.com/xxrenzhe/ai-video-clipper-benchmark) - MIT-licensed FFmpeg vertical-layout scripts, 1080x1920 caption safe-zone templates, and reproducible CSV benchmarks for 16:9-to-9:16 multimodal video clipping. `Beginner`
 
 ### Reading & Research
 
