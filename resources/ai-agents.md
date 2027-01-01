@@ -18,6 +18,8 @@
 - [Semantic Kernel (Microsoft)](https://learn.microsoft.com/en-us/semantic-kernel/overview/) - SDK for integrating LLMs into applications with agent capabilities. `Intermediate`
 - [Anthropic: Tool Use Documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) - Building tool-using AI agents with Claude. `Intermediate`
 
+- [NuboTrip Global Visa & Travel MCP](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp) - Open-source MIT MCP server (zero-auth remote Streamable-HTTP & offline stdio) plus CC-BY-4.0 public JSON API covering 11-passport visa rules, digital arrival cards, roaming vs 5G eSIM, and EU261/US DOT flight claims. `All Levels`
+
 ### Reading & Research
 
 - [Lil'Log: LLM-Powered Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) - Comprehensive blog post on LLM agent architectures. `Intermediate`
