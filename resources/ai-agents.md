@@ -17,6 +17,7 @@
 - [AutoGen (Microsoft)](https://microsoft.github.io/autogen/) - Framework for building multi-agent conversational systems. `Intermediate`
 - [Semantic Kernel (Microsoft)](https://learn.microsoft.com/en-us/semantic-kernel/overview/) - SDK for integrating LLMs into applications with agent capabilities. `Intermediate`
 - [Anthropic: Tool Use Documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use) - Building tool-using AI agents with Claude. `Intermediate`
+- [Sumlator MCP Server](https://sumlator.com/developers) - Free, zero-auth Streamable HTTP MCP server and open web datasets for tool-using AI agents (Sumlator, sumlator.com). `All Levels`
 
 ### Reading & Research
 
