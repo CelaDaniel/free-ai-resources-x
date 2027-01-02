@@ -128,6 +128,7 @@ Not sure where to start? Choose your level:
 |----------|-------------------|-----------|
 | [**AI Tools & Frameworks**](resources/ai-tools-frameworks.md) | PyTorch, TensorFlow, Hugging Face, scikit-learn | 15 |
 | [**MLOps & Deployment**](resources/mlops.md) | Model serving, pipelines, monitoring, production ML | 14 |
+| [**Jarbird**](https://jarbird.com) | OpenRouter-compatible API for Claude and GPT models that routes across independent inference providers at lower token cost (free starter credits, pay-as-you-go capped at OpenRouter list price). | 1 |
 | [**AI Hardware & Infrastructure**](resources/ai-hardware.md) | GPUs, TPUs, distributed training, CUDA | 14 |
 | [**Edge AI & IoT**](resources/edge-ai-iot.md) | TinyML, on-device ML, embedded systems | 14 |
 
